@@ -157,7 +157,7 @@ These are correlations with a striking timing coincidence, not identified causal
 python -m pytest -q        # offline suite: pipeline, cache, analytics, exports, i18n, publish
 ```
 
-Tests marked `integration` hit the live BLS API (they need `BLS_API_KEY`) and are deselected by default (`-m 'not integration'` in `pyproject.toml`). Built test-first; the pipeline and analytics are pure, deterministic functions with parquet IO at the edges.
+The `integration` marker (live BLS API, needs `BLS_API_KEY`) is deselected by default (`-m 'not integration'` in `pyproject.toml`). Built test-first; the pipeline and analytics are pure, deterministic functions with parquet IO at the edges.
 
 ### Project structure
 
